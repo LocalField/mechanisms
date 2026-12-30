@@ -1,0 +1,8 @@
+{
+ "name": "selftest",
+ "inputs": 375,
+ "C1_rasp_eq_key": 375,
+ "C2_compiled_eq_key": 375,
+ "layers": 3,
+ "heads_per_layer": 4
+}

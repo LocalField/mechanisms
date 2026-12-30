@@ -1,0 +1,8 @@
+.lake/
+.venv/
+__pycache__/
+
+# rebuilt by experiment/compile_export.py and experiment/convert.py
+experiment/out/*.npz
+experiment/out/*.pt
+experiment/out/*.meta.json

@@ -1,0 +1,8 @@
+{
+ "name": "registered",
+ "inputs": 32,
+ "C1_rasp_eq_key": 32,
+ "C2_compiled_eq_key": 32,
+ "layers": 3,
+ "heads_per_layer": 4
+}

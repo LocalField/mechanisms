@@ -1,0 +1,17 @@
+{
+ "name": "selftest",
+ "inputs": 375,
+ "C3_decoded_agree": 375,
+ "C3_layers_agree_1e-4": 375,
+ "C3_max_abs_diff": 0.0,
+ "C4_heads_with_nonzero_WQ": {
+  "0": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "1": [],
+  "2": []
+ }
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "mechanisms: Lean 4 proofs about what a transformer computes"
+type: software
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/LocalField/mechanisms"
+authors:
+  - given-names: Brody
+    email: Brody01728@gmail.com
+    orcid: "https://orcid.org/0009-0007-8604-5996"
+keywords:
+  - mechanistic interpretability
+  - attention
+  - Tracr
+  - Lean 4
+  - Mathlib
+  - formal verification

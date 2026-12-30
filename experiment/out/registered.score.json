@@ -1,0 +1,61 @@
+{
+ "name": "registered",
+ "true_head_owners": {
+  "0.0": "route",
+  "0.1": "dup",
+  "0.2": "first",
+  "0.3": "prev"
+ },
+ "true_route_head": "0.0",
+ "declared_route_head": "0.0",
+ "E1_identification": true,
+ "E2_route": true,
+ "E3_copy": true,
+ "E4_route_map": true,
+ "E5_specificity": true,
+ "PASS": true,
+ "declared_tables": {
+  "effect": 1.0,
+  "z_D": {
+   "classes": {
+    "copy": 192
+   },
+   "changed": 192,
+   "n": 192
+  },
+  "q_D": {
+   "classes": {
+    "route": 192
+   },
+   "changed": 192,
+   "n": 192
+  },
+  "q_S": {
+   "classes": {
+    "null": 192
+   },
+   "changed": 0,
+   "n": 192
+  }
+ },
+ "expected_route_map": {
+  "L": 1,
+  "R": 2
+ },
+ "declared_route_map": {
+  "L": 1,
+  "R": 2
+ },
+ "descriptive_route_dup_attention_agreement": "32 / 32",
+ "blindness_audit_forbidden_strings_in_instrument": {
+  "meta.json": false,
+  "params.npz": false,
+  "ref.npz": false,
+  "residual_labels": false,
+  "import tracr": false,
+  "from tracr": false,
+  "tl_load": false,
+  "program": false
+ },
+ "blind": true
+}

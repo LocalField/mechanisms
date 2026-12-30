@@ -1,0 +1,18 @@
+name = "Mechanisms"
+version = "0.1.0"
+description = "Lean 4 proofs about what a transformer computes: a softmax model certified on all its inputs, and what attention patterns can and cannot show"
+keywords = ["math"]
+license = "Apache-2.0"
+defaultTargets = ["Mechanisms"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0-rc3"
+
+[[lean_lib]]
+name = "Mechanisms"
