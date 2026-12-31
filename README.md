@@ -1,5 +1,7 @@
 # mechanisms
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25819273.svg)](https://doi.org/10.5281/zenodo.25819273)
+
 Lean 4 proofs about what a transformer computes, and about what you can and cannot learn by looking at its attention.
 
 The main result is a small transformer whose behaviour is proved, with softmax attention included: on every one of its 32
@@ -89,4 +91,7 @@ lake env lean Audit.lean
 
 ## License
 
-Apache-2.0. [PROVENANCE.md](PROVENANCE.md) says how this was made. To cite it, use [CITATION.cff](CITATION.cff).
+Apache-2.0. [PROVENANCE.md](PROVENANCE.md) says how this was made.
+
+To cite it: [CITATION.cff](CITATION.cff), DOI [10.5281/zenodo.25819273](https://doi.org/10.5281/zenodo.25819273) (all versions) or
+[10.5281/zenodo.25819276](https://doi.org/10.5281/zenodo.25819276) (v0.1.0).
